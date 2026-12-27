@@ -1,4 +1,9 @@
-# Hi, I'm Prem Kumar Eslavath
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/premkumar777-sys/premkumar777-sys/main/assets/header-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/premkumar777-sys/premkumar777-sys/main/assets/header-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/premkumar777-sys/premkumar777-sys/main/assets/header-dark.svg">
+  <img width="100%" alt="Hi, I'm Prem Kumar. A tracked hand counts to five: 1st place at Hackforge 2026, 2 apps for HSGA Telangana, 3,800+ users on SmartFit AI, 4 years of B.Tech CSE (AI and ML) at CMRIT finishing in 2028, and open to work. Then the view blinks and shows a text portrait of me beside my skills, work and contact details." src="https://raw.githubusercontent.com/premkumar777-sys/premkumar777-sys/main/assets/header-light.svg">
+</picture>
 
 I'm a full-stack developer from Hyderabad, India. I build web and mobile apps with React, TypeScript and Supabase, and I care about keeping them fast and secure.
 
